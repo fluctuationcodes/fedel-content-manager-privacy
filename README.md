@@ -1,0 +1,1 @@
+# fedel-content-manager-privacy
